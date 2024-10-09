@@ -2,3 +2,6 @@
 
 Screenshot of Dashboard:
 ![COVID-19 Dashboard](https://github.com/user-attachments/assets/2226ba9d-c296-4407-bc27-62a032ca839e)
+
+This Dashboard was created with the help of an instructional video.
+Link to video: https://youtu.be/QILNlRvJlfQ?si=tqpltomjW009UE5A
